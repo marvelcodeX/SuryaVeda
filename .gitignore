@@ -27,6 +27,9 @@ backend/.env.*
 backend/suryaveda.db
 instance/
 
+# Local project notes
+all_info.md
+
 # Python
 __pycache__/
 *.py[cod]

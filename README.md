@@ -139,5 +139,12 @@ Frontend runs at `http://localhost:3000`
 
 ## Contributors
 
-- [marvelcodeX](https://github.com/marvelcodeX)
-- [connectjk](https://github.com/connectjk)
+- [Niveditha](https://github.com/marvelcodeX)
+- [Aastha](https://github.com/AasthathecoderX)
+
+---
+
+## Demo Images
+![Screenshot](Demo_Images/SuryaVeda_1.png)
+![Screenshot](Demo_Images/SuryaVeda_7.png)
+![Screenshot](Demo_Images/SuryaVeda_12.png)
