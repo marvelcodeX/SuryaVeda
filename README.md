@@ -145,6 +145,8 @@ Frontend runs at `http://localhost:3000`
 ---
 
 ## Demo Images
-![Screenshot](Demo_Images/SuryaVeda_1.png)
-![Screenshot](Demo_Images/SuryaVeda_7.png)
-![Screenshot](Demo_Images/SuryaVeda_12.png)
+| | |
+|---|---|
+| ![Screenshot](Demo_Images/SuryaVeda_1.png) | ![Screenshot](Demo_Images/SuryaVeda_7.png) |
+| ![Screenshot](Demo_Images/SuryaVeda_12.png) | |
+
